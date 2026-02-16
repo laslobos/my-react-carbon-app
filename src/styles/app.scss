@@ -1,0 +1,8 @@
+/* No custom styling — rely on Carbon's prebuilt CSS for all design tokens and styles. */
+
+/* Keep this file available for tiny app-level utilities, but do NOT override Carbon variables. */
+
+/* Ensure main app content sits below a fixed header (64px height) */
+.app-root {
+	padding-top: 48px;
+}
